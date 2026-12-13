@@ -1,38 +1,54 @@
-<div align="center">
+# Abdallah · عبدالله
 
-# Abdallah — `@Binhanaa`
+I make Mac apps for people who switch between Arabic and English. I founded [Arab Dynamic](https://github.com/ArabDynamic) to work on the details that matter when two languages share a screen.
 
-### **Native macOS Systems Architect · Swift 6 & Rust Engineer · Bilingual (`RTL`/`LTR`) Product Designer**  
-### **مهندس أنظمة وتطبيقات ماك الأصيلة · مطوّر محركات `Swift 6` و`Rust` · تصميم ثنائي اللغة عالي الدقة**
+<p dir="rtl">أنا عبدالله، مطوّر تطبيقات ماك ومؤسّس <a href="https://github.com/ArabDynamic">Arab Dynamic</a>. أهتم بما يحدث حين تجتمع لغتان في سطر واحد، من موضع المؤشر بعد كلمة عربية إلى ترتيب الأقواس حول اسم دالة.</p>
 
-[![macOS Native](https://img.shields.io/badge/macOS-Apple%20Silicon%20Systems-0A84FF?style=flat-square&logo=apple&logoColor=white)](https://github.com/Binhanaa)
-[![Swift 6](https://img.shields.io/badge/Swift%206-Strict%20Concurrency-F05138?style=flat-square&logo=swift&logoColor=white)](https://github.com/Binhanaa)
-[![Rust](https://img.shields.io/badge/Rust-Static%20FFI%20%26%20SQLite%20WAL-F97316?style=flat-square&logo=rust&logoColor=white)](https://github.com/Binhanaa)
-[![Bilingual RTL/LTR](https://img.shields.io/badge/UI%20Craft-Arabic%20RTL%20%26%20English%20LTR-10B981?style=flat-square)](https://github.com/Binhanaa)
+## Mac apps · تطبيقات ماك
 
-</div>
+<table>
+<tr>
+<td align="center"><a href="https://github.com/Binhanaa/shihab"><img src="https://raw.githubusercontent.com/Binhanaa/shihab/main/docs/screenshots/shihab-logo.png" width="54" alt="Shihab"></a></td>
+<td>
+<a href="https://github.com/Binhanaa/shihab"><strong>Shihab · شِهاب</strong></a><br>
+Browse the web in Arabic or English with a WebKit browser for Mac.
+<div dir="rtl">تصفّح الويب بواجهة عربية أو إنجليزية مع متصفّح مبني على WebKit.</div>
+</td>
+<td align="center"><a href="https://github.com/Binhanaa/shihab/releases/latest">Download<br>تنزيل</a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/Binhanaa/LamhaTranslate"><img src="https://raw.githubusercontent.com/Binhanaa/LamhaTranslate/main/docs/logo.png" width="54" alt="Lamha"></a></td>
+<td>
+<a href="https://github.com/Binhanaa/LamhaTranslate"><strong>Lamha · لمحة</strong></a><br>
+Select text and read its translation without leaving the page.
+<div dir="rtl">حدّد نصًا واقرأ ترجمته من دون مغادرة الصفحة.</div>
+</td>
+<td align="center"><a href="https://github.com/Binhanaa/LamhaTranslate/releases/latest">Download<br>تنزيل</a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/Binhanaa/MacPad"><img src="https://raw.githubusercontent.com/Binhanaa/MacPad/main/docs/logo.png" width="54" alt="MacPad"></a></td>
+<td>
+<a href="https://github.com/Binhanaa/MacPad"><strong>MacPad</strong></a><br>
+Edit code alongside Arabic text and search with regular expressions.
+<div dir="rtl">حرّر الشيفرة والنصوص العربية وابحث بالتعبيرات النمطية.</div>
+</td>
+<td align="center"><a href="https://github.com/Binhanaa/MacPad/releases/latest">Download<br>تنزيل</a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/Binhanaa/ColorVault"><img src="https://raw.githubusercontent.com/Binhanaa/ColorVault/main/docs/logo.png" width="54" alt="ColorVault Pro"></a></td>
+<td>
+<a href="https://github.com/Binhanaa/ColorVault"><strong>ColorVault Pro · خزنة الألوان</strong></a><br>
+Pick colors, check contrast and export palettes from the menu bar.
+<div dir="rtl">التقط الألوان وافحص التباين وصدّر لوحاتك من شريط القوائم.</div>
+</td>
+<td align="center"><a href="https://github.com/Binhanaa/ColorVault/releases/latest">Download<br>تنزيل</a></td>
+</tr>
+</table>
 
----
+## Inside the apps · خلف التطبيقات
 
-## Engineering Philosophy — الفلسفة الهندسية
+I use **Swift, AppKit and SwiftUI** for Mac interfaces, **WebKit** for browsing, and **Rust or C++** for work such as color calculations and text processing.
 
-I design and build **zero-bloat, local-first native macOS software and sovereign AI/web systems** — combining **Swift 6 (Strict Concurrency)**, **AppKit/SwiftUI**, **compiled Rust `staticlib` engines**, **SQLite WAL**, and **Apple WebKit/Metal** with mathematical optical symmetry and first-class **Arabic (`RTL`) / English (`LTR`)** parity.
+<p dir="rtl">أستخدم أدوات ماك الأصلية لبناء الواجهات، وأفصل حسابات الألوان ومعالجة النصوص عن الواجهة حتى أختبر كل جزء على حدة.</p>
 
----
-
-## Flagship Public macOS Applications — أبرز التطبيقات المنشورة
-
-| Project | Stack | Footprint & Focus | Links |
-| :--- | :--- | :--- | :--- |
-| **[Shihab Browser — شِهاب](https://github.com/Binhanaa/shihab)** | `Swift 6` · `Rust C-ABI` · `WebKit` · `SQLite WAL` | **`3.7 MB` Sovereign Native macOS Browser** — `0 MB` idle tab hibernation, C++ & right-click similar-ad blocker, image-safe Dark/Light V8 engine & Touch ID `.shihabvault` backup. | [Repo](https://github.com/Binhanaa/shihab) · [Showcase](https://binhanaa.github.io/shihab/) · [Release](https://github.com/Binhanaa/shihab/releases/latest) |
-| **[Lamha — لمحة](https://github.com/Binhanaa/LamhaTranslate)** | `Swift` · `AppKit HUD` · `Manifest V3` | **Zero-Latency Instant Selection Translator** — `0 ms` pre-fetched translation across 16 `RTL`/`LTR` languages with adaptive Dark/White Glass HUD & browser extension. | [Repo](https://github.com/Binhanaa/LamhaTranslate) · [Release](https://github.com/Binhanaa/LamhaTranslate/releases/latest) |
-| **[ColorVault Pro — خزنة الألوان](https://github.com/Binhanaa/ColorVault)** | `SwiftUI` · `Rust OkLab` · `SQLite WAL` | **Menu Bar Color & Accessibility Studio** — 360° chromatic wheel, WCAG 2.1 AA/AAA 1-click auto-fixer, CVD vision simulator & 9-framework code export. | [Repo](https://github.com/Binhanaa/ColorVault) · [Release](https://github.com/Binhanaa/ColorVault/releases/latest) |
-| **[MacPad](https://github.com/Binhanaa/MacPad)** | `Objective-C++` · `C++` · `Scintilla` · `Lexilla` | **Fast Zero-Telemetry Code & RTL Text Editor** — Native multi-tab source editor with regex search, bidirectional code folding & full Arabic `RTL` editing. | [Repo](https://github.com/Binhanaa/MacPad) · [Release](https://github.com/Binhanaa/MacPad/releases/latest) |
-
----
-
-## Core Technical Domains
-
-- **Native Apple Systems:** `Swift 6` (`@MainActor`, `Actors`, `Sendable`), `SwiftUI` + `AppKit`, `WebKit`, `Metal`, `LocalAuthentication` (`Touch ID`), `CryptoKit` (`AES-256-GCM`), `Keychain`.
-- **Compiled Systems & Storage:** `Rust` (`staticlib` C-ABI, panic-safe FFI, `OkLab` math, URL/text state machines), `C++`, `SQLite 3` (`WAL` + `FTS5`).
-- **Full-Stack & AI Systems:** `TypeScript`, `Next.js`, `Node.js`, `Python`, Multi-Agent Deliberation & Neuro-Symbolic Verification Gates.
+[Explore Shihab · جولة في شِهاب](https://binhanaa.github.io/shihab/) &nbsp; · &nbsp; [Arab Dynamic](https://github.com/ArabDynamic)
