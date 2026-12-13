@@ -1,12 +1,21 @@
 # Abdallah · عبدالله
 
-I make Mac apps for people who switch between Arabic and English. I founded [Arab Dynamic](https://github.com/ArabDynamic) to work on the details that matter when two languages share a screen.
+I founded [Arab Dynamic](https://arabdynamic.com/), a software studio in Riyadh. Here on GitHub I share native Mac apps for people who switch between Arabic and English.
 
-<p dir="rtl">أنا عبدالله، مطوّر تطبيقات ماك ومؤسّس <a href="https://github.com/ArabDynamic">Arab Dynamic</a>. أهتم بما يحدث حين تجتمع لغتان في سطر واحد، من موضع المؤشر بعد كلمة عربية إلى ترتيب الأقواس حول اسم دالة.</p>
+<p dir="rtl">أنا عبدالله، مطوّر تطبيقات ماك ومؤسّس استوديو <a href="https://arabdynamic.com/">عرب ديناميك</a> في الرياض. أهتم بما يحدث حين تجتمع لغتان في سطر واحد، من موضع المؤشر بعد كلمة عربية إلى ترتيب الأقواس حول اسم دالة.</p>
 
 ## Mac apps · تطبيقات ماك
 
 <table>
+<tr>
+<td align="center"><a href="https://github.com/ArabDynamic/SQUIRREL"><img src="https://raw.githubusercontent.com/ArabDynamic/SQUIRREL/main/Resources/SQUIRREL_Logo.png" width="54" alt="SQUIRREL"></a></td>
+<td>
+<a href="https://github.com/ArabDynamic/SQUIRREL"><strong>SQUIRREL</strong></a> · Arab Dynamic<br>
+Write Arabic and English in the same document with automatic paragraph direction.
+<div dir="rtl">اكتب بالعربية والإنجليزية في مستند واحد باتجاه تلقائي لكل فقرة.</div>
+</td>
+<td align="center"><a href="https://github.com/ArabDynamic/SQUIRREL/releases">Beta<br>تجريبي</a></td>
+</tr>
 <tr>
 <td align="center"><a href="https://github.com/Binhanaa/shihab"><img src="https://raw.githubusercontent.com/Binhanaa/shihab/main/docs/screenshots/shihab-logo.png" width="54" alt="Shihab"></a></td>
 <td>
